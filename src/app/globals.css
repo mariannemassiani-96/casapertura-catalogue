@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --vert-fonce: #35402E;
+  --vert: #4F5E46;
+  --vert-moyen: #4a5a3a;
+  --terre: #C27A4A;
+  --creme: #F5F0E8;
+  --creme-light: #FAF7F2;
+  --creme-fonce: #E8E0D0;
+  --noir: #1a1a1a;
+  --gris: #8A8A7A;
+  --gris-clair: #e8e4dc;
+  --blanc: #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--creme-light);
+  color: var(--noir);
+  font-weight: 300;
+}
