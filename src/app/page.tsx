@@ -6,6 +6,7 @@ import FinitionsSecurite from '@/components/catalogue/sections/FinitionsSecurite
 import Processus from '@/components/catalogue/sections/Processus'
 import NosUsines from '@/components/catalogue/sections/NosUsines'
 import Garanties from '@/components/catalogue/sections/Garanties'
+import ProduitsComplementaires from '@/components/catalogue/sections/ProduitsComplementaires'
 import Reseau from '@/components/catalogue/sections/Reseau'
 import Contact from '@/components/catalogue/sections/Contact'
 
@@ -16,6 +17,7 @@ export default function Home() {
       <main className="lg:ml-64 flex-1 overflow-x-hidden">
         <Cover />
         <Gammes />
+        <ProduitsComplementaires />
         <MurDesBesoins />
         <FinitionsSecurite />
         <Processus />

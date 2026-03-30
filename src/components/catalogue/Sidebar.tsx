@@ -18,6 +18,19 @@ const NAV_SECTIONS = [
     ]
   },
   {
+    label: 'Produits complémentaires',
+    links: [
+      { id: 'produits-complementaires', label: 'Vue d\'ensemble', sub: false },
+      { id: 'volet-roulant', label: '↳ Volet roulant', sub: true },
+      { id: 'volet-battant', label: '↳ Volet battant', sub: true },
+      { id: 'porte-garage', label: '↳ Porte de garage', sub: true },
+      { id: 'moustiquaire', label: '↳ Moustiquaire', sub: true },
+      { id: 'store-interieur', label: '↳ Store intérieur', sub: true },
+      { id: 'garde-corps-barreau', label: '↳ Garde-corps barreaudé', sub: true },
+      { id: 'garde-corps-vitre', label: '↳ Garde-corps vitré', sub: true },
+    ]
+  },
+  {
     label: 'Notre méthode',
     links: [
       { id: 'besoins', label: 'Le Mur des Besoins', sub: false },
